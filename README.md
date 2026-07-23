@@ -60,7 +60,7 @@
 
 ### 📫 联系我 / Reach Me
 
-- 📧 邮箱 / Email: [258553125+luxpapilio@users.noreply.github.com]
+- 📧 邮箱 / Email: [3200319538@qq.com]
 - 🌐 个人博客 / Blog: [https://luxpapilio.github.io/]
 
 ---
