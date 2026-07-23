@@ -3,7 +3,7 @@
 -->
 
 <div align="center">
-  <h1>🧑‍💻 你好，我是 / Hi, I'm [你的用户名]</h1>
+  <h1>🧑‍💻 你好，我是 / Hi, I'm luxpapilio</h1>
   <p>
     <b>初中生开发者 · Python 爱好者 · TUI 探索者</b><br>
     <b>Middle School Developer · Python Lover · TUI Explorer</b>
